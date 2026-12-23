@@ -1,0 +1,14 @@
+interface:
+  display_name: UX Design Laws
+  short_description: Audit and implement nine UX design principles
+  default_prompt: Use $ux-design-laws to audit, improve and verify the UX of my project
+    without breaking existing functionality.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
